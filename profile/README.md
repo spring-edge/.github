@@ -1,4 +1,4 @@
-<a href="https://www.springedge.com"><img src="banner.png" alt="SpringEdge: SMS and WhatsApp for Indian businesses, from your code or the software you already run" width="100%"></a>
+<a href="https://www.springedge.com"><img src="https://raw.githubusercontent.com/spring-edge/.github/main/profile/banner.png" alt="SpringEdge: SMS and WhatsApp for Indian businesses, from your code or the software you already run" width="100%"></a>
 
 <p align="center">
   <a href="https://www.springedge.com"><b>springedge.com</b></a> ·
