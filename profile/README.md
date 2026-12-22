@@ -8,7 +8,7 @@
   <a href="#support">Support</a>
 </p>
 
-SpringEdge has sent SMS for Indian businesses since 2015: OTPs, order updates, invoices and reminders, on DLT-registered sender IDs and templates, with a delivery report for every message. WhatsApp Business messages go through the same account and the same API key.
+SpringEdge is a bulk SMS service provider and WhatsApp Business API provider in India. Since 2014 we have helped 5,000+ businesses send OTPs, order updates, invoices and reminders on DLT-registered sender IDs and templates, with a delivery report for every message. SMS and WhatsApp go through the same account and the same API key.
 
 This is where our open-source code lives: official SDKs, API collections, and free add-ons for the software Indian businesses already use.
 
@@ -102,17 +102,17 @@ The text must match one of your DLT-approved templates for that sender ID, or op
 
 ## Integrations
 
-Free add-ons that send SMS and WhatsApp from the software you already run. They read your own sender IDs and approved templates from your account, so every message matches DLT.
+**SpringEdge Messaging** add-ons are free and send SMS and WhatsApp messages from the software you already run. They read your own sender IDs and approved templates from your account, so every message matches DLT.
 
 | Software | What it sends | Get it |
 |---|---|---|
-| **WooCommerce** | Order SMS, admin alerts, COD order verification by OTP, WhatsApp | [WordPress.org](https://wordpress.org/plugins/springedge-sms/) · [source](https://github.com/spring-edge/springedge-sms-woocommerce) |
-| **Chrome** | DLT SMS and WhatsApp templates from the browser, bulk CSV sends, delivery status | [Chrome Web Store](https://chromewebstore.google.com/detail/kkocbflcbijpdgophmbopianlpbcfhbh) · [source](https://github.com/spring-edge/springedge-sms-chrome-extension) |
+| **WooCommerce** | Order SMS, admin alerts, COD order verification by OTP, WhatsApp | [WordPress.org](https://wordpress.org/plugins/springedge-sms/) · [source](https://github.com/spring-edge/springedge-woocommerce) |
+| **Chrome** | DLT SMS and WhatsApp templates from the browser, bulk CSV sends, delivery status | [Chrome Web Store](https://chromewebstore.google.com/detail/kkocbflcbijpdgophmbopianlpbcfhbh) · [source](https://github.com/spring-edge/springedge-chrome-extension) |
 | **n8n** | SMS and WhatsApp steps in any n8n workflow | [npm](https://www.npmjs.com/package/n8n-nodes-springedge) · [source](https://github.com/spring-edge/n8n-nodes-springedge) |
-| **TallyPrime and BUSY** | Invoices, receipts and payment reminders by SMS or WhatsApp (Windows) | [Download](https://github.com/spring-edge/springedge-sms-tally-busy/releases/latest) · [source](https://github.com/spring-edge/springedge-sms-tally-busy) |
-| **PrestaShop 8 and 9** | Order-status SMS and WhatsApp, new-order alerts, welcome messages | [Download](https://github.com/spring-edge/springedge-sms-prestashop/releases/latest) · [source](https://github.com/spring-edge/springedge-sms-prestashop) |
-| **ERPNext** (v15, v16) | ERPNext's own SMS through SpringEdge with real errors and delivery status, WhatsApp via frappe_whatsapp | [Install](https://github.com/spring-edge/springedge-sms-erpnext#installation) · [source](https://github.com/spring-edge/springedge-sms-erpnext) |
-| **Vtiger CRM** | SMS from records, lists and workflows, delivery status, a WhatsApp workflow module | [Download](https://github.com/spring-edge/springedge-sms-vtiger/releases) · [source](https://github.com/spring-edge/springedge-sms-vtiger) |
+| **TallyPrime and BUSY** | Invoices, receipts and payment reminders by SMS or WhatsApp (Windows) | [Download](https://github.com/spring-edge/springedge-tally-busy/releases/latest) · [source](https://github.com/spring-edge/springedge-tally-busy) |
+| **PrestaShop 8 and 9** | Order-status SMS and WhatsApp, new-order alerts, welcome messages | [Download](https://github.com/spring-edge/springedge-prestashop/releases/latest) · [source](https://github.com/spring-edge/springedge-prestashop) |
+| **ERPNext** (v15, v16) | ERPNext's own SMS through SpringEdge with real errors and delivery status, WhatsApp via frappe_whatsapp | [Install](https://github.com/spring-edge/springedge-erpnext#installation) · [source](https://github.com/spring-edge/springedge-erpnext) |
+| **Vtiger CRM** | SMS from records, lists and workflows, delivery status, a WhatsApp workflow module | [Download](https://github.com/spring-edge/springedge-vtiger/releases) · [source](https://github.com/spring-edge/springedge-vtiger) |
 
 ## How we build these
 
